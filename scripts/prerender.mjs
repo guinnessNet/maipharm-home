@@ -5,7 +5,7 @@ import { resolve, dirname, join, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const distDir = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
-const routes = ['/', '/about', '/products', '/customer', '/products/ndsd',
+const routes = ['/', '/pharmsquare', '/about', '/products', '/customer', '/products/ndsd',
   ...Array.from({ length: 8 }, (_, i) => `/products/${i + 1}`)];
 const origin = 'https://maipharm.com';
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript',
