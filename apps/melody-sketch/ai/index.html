@@ -21,7 +21,9 @@ fieldset{border:0;margin:18px 0;padding:0;display:grid;gap:12px;min-width:0}sele
 <small>사진은 선택한 외부 AI의 정책에 따라 처리됩니다. 보내기 전에 개인정보를 가려 주세요.</small>
 <fieldset aria-label="악보 변환 설정">
 <label>가져올 파트<select id="part">
+<option value="auto">자동 판별 · 성부별로 분리</option>
 <option value="melody">주선율</option><option value="soprano">소프라노</option><option value="alto">알토</option><option value="tenor">테너</option><option value="bass">베이스</option><option value="rightHand">피아노 오른손</option><option value="leftHand">피아노 왼손</option><option value="custom">직접 지정</option></select></label>
+<small id="autoHelp">합창곡이면 AI가 각 성부와 피아노를 한 파일에 나눠 담습니다. 앱의 ‘AI로 악보 가져오기’에 자동 판별이 없다면 주선율이나 특정 성부를 선택하세요.</small>
 <input id="custom" aria-label="파트 이름" placeholder="파트 이름을 입력하세요" maxlength="100" hidden>
 <label>반주<select id="backing"><option value="none">없음</option><option value="piano">피아노 반주</option><option value="otherParts">다른 성부를 한 보표로 합치기</option></select></label>
 <label><input id="lyrics" type="checkbox" checked> 가사 포함</label>
@@ -31,7 +33,9 @@ fieldset{border:0;margin:18px 0;padding:0;display:grid;gap:12px;min-width:0}sele
 <details><summary>영문 요청문 확인하기</summary><textarea rows="10" readonly aria-label="영문 요청문"></textarea><a href="./instructions.md">AI 파일 형식 안내</a></details></section>
 <section><h2><strong>02</strong> 악보 파일 가져오기</h2>
 <p>AI가 만든 .mscore.json 파일을 내려받으세요. 앱에서 ‘저장한 멜로디 → 가져오기 → AI로 악보 가져오기’를 열고 한 곡에 속한 파일을 모두 선택하세요. 음표와 가사를 확인하고 저장하세요.</p>
-<a href="./spring.mscore.json" download>예제 악보 받기 · 봄날의 산책 (8마디)</a></section>
+<a href="./spring.mscore.json" download>예제 악보 받기 · 봄날의 산책 (8마디)</a>
+<p><a href="./spring-choir.mscore.json" download>성부 연습 예제 받기 · 봄밤의 노래 (4성부와 피아노)</a></p>
+<small>성부 연습을 지원하는 앱에서 v3 파일을 열면 미리보기에서 내 성부를 선택할 수 있습니다. 저장한 뒤에도 ‘성부 연습’에서 성부를 바꾸고 각 파트의 음량을 조절할 수 있습니다.</small></section>
 <section><h2>파일 검사와 변환 <small>선택 사항</small></h2>
 <p>AI가 만든 파일을 선택하면 형식과 마디를 검사하고 한 곡으로 합칩니다. 파일은 브라우저 안에서만 처리됩니다. 변환한 .melody.json 파일은 앱의 ‘파일에서 가져오기’로 여세요.</p>
 <input type="file" multiple aria-label="AI 악보 파일 선택"><output role="status"></output>
