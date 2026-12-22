@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "android": { "min": "1.0.0", "recommended": "1.0.0", "store": "https://play.google.com/store/apps/details?id=com.maipharm.melodysketch" },
-  "ios": { "min": "1.0.0", "recommended": "1.0.0", "store": "", "ad": { "enabled": false } },
+  "ios": { "min": "1.0.0", "recommended": "1.0.0", "store": "https://apps.apple.com/kr/app/id6839850616", "ad": { "enabled": false }, "adMobEnabled": true },
   "message": "",
   "ad": {
     "enabled": true,
